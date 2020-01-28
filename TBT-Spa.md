@@ -1,6 +1,6 @@
 ## _**Chi siamo**_
 
-_**TBT Spa**_ è una startup innovativa composta da un team di sviluppatori, architetti del software e grafici professionisti con esperienza nel settore Information Technology (IT), specializzati in produzione e sviluppo app per aziende e startup e sviluppo siti e prodotti web._
+_**TBT Spa**_ è una startup innovativa composta da un team di sviluppatori, architetti del software e grafici professionisti con esperienza nel settore Information Technology (IT), specializzati in produzione e sviluppo app per aziende e startup e sviluppo siti e prodotti web.
 
 _**TBT Spa**_ è sviluppatore iOS e sviluppatore Android, progetta e sviluppa applicazioni (app) per dispositivi Android, Apple iPad, Apple iPhone e Windows 10 Deskop.
 
