@@ -1,5 +1,7 @@
 ## _**Chi siamo**_
 
+![TBT LOGO](https://user-images.githubusercontent.com/56298575/73244815-1a9e0c80-41ab-11ea-8ad1-6ac4ba45aaba.png)
+
 _**TBT Spa**_ è una startup innovativa composta da un team di sviluppatori, architetti del software e grafici professionisti con esperienza nel settore Information Technology (IT), specializzati in produzione e sviluppo app per aziende e startup e sviluppo siti e prodotti web.
 
 _**TBT Spa**_ è sviluppatore iOS e sviluppatore Android, progetta e sviluppa applicazioni (app) per dispositivi Android, Apple iPad, Apple iPhone e Windows 10 Deskop.
