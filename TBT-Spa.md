@@ -14,5 +14,3 @@ La nostra sede principale è a Chivasso, in provincia di Torino. Operiamo dirett
 
 ![Mappa TBT](https://user-images.githubusercontent.com/56298575/73245095-bb8cc780-41ab-11ea-8365-4287394fd348.png)
 
-Siamo partner Microsoft e siamo tra le poche aziende che sviluppano applicazioni native ottimizzate per sistema operativo Windows 10 in ambito desktop.
- 
