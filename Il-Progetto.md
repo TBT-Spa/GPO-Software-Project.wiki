@@ -3,5 +3,5 @@ L'azienda discografica _**"Ihana Disk"**_ ha contattato la nostra prestigiosa az
 ![Immagine](https://user-images.githubusercontent.com/56298575/70975701-b87dc200-20aa-11ea-9476-03690993c2b7.png)
 
 
-Le caratteristiche specifiche del progetto verranno concordate con l'azienda discografica _Ihana Disk_ tramite apposite riunioni e confronti riportati in verbali. Successivamente le informazioni ottenute saranno organizzate attraverso un Project Charter in modo da rendere il lavoro più semplice e facile da monitorare. 
+Le caratteristiche specifiche del progetto verranno concordate con l'azienda discografica _Ihana Disk_ tramite apposite riunioni e confronti riportati in verbali. Successivamente le informazioni ottenute saranno organizzate attraverso un [Project Charter](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Project-Charter) in modo da rendere il lavoro più semplice e facile da monitorare. 
 
