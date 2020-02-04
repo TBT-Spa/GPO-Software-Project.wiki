@@ -15,6 +15,6 @@ La nostra sede principale è a _Chivasso_, in provincia di Torino. Operiamo dire
 ![Mappa TBT](https://user-images.githubusercontent.com/56298575/73245095-bb8cc780-41ab-11ea-8365-4287394fd348.png) 
 
 
-Via Caduti per la Libertà 41c, Chivasso (TO)
-+ 011 897 2855 / +39 346 8925267
+ _Via Caduti per la Libertà 41c, Chivasso (TO)_
+_+011 897 2855 / +39 346 8925267_
 
