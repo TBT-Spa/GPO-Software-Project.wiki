@@ -6,7 +6,7 @@ _**TBT Spa**_ è una startup innovativa composta da un team di sviluppatori, arc
 
 _**TBT Spa**_ è sviluppatore iOS e sviluppatore Android, progetta e sviluppa applicazioni (app) per dispositivi Android, Apple iPad, Apple iPhone e Windows 10 Deskop.
 
-Siamo programmatori e sviluppatori Android e sviluppiamo app per piattaforma Android, su dispositivi smartphone, tablet e mobile.
+
 
 ***
 ## _**Contatti**_
