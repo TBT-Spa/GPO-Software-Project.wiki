@@ -12,5 +12,9 @@ _**TBT Spa**_ è sviluppatore iOS e sviluppatore Android, progetta e sviluppa ap
 ## _**Contatti**_
 La nostra sede principale è a _Chivasso_, in provincia di Torino. Operiamo direttamente a Chivasso, Settimo e Torino e nel resto d'Italia tramite partners.
 
-![Mappa TBT](https://user-images.githubusercontent.com/56298575/73245095-bb8cc780-41ab-11ea-8365-4287394fd348.png)
+![Mappa TBT](https://user-images.githubusercontent.com/56298575/73245095-bb8cc780-41ab-11ea-8365-4287394fd348.png) 
+
+
+Via Caduti per la Libertà 41c, Chivasso (TO)
++ 011 897 2855 / +39 346 8925267
 
