@@ -29,7 +29,7 @@ _Inizio riunione con il cliente alle ore 8:11._
 
 Il Project Manager dell'azienda discografica ha precisato che vorrebbe che il programma sia scritto con il linguaggio di programmazione Java. 
 Inoltre abbiamo discusso sulla tonalità di azzurro che desiderava il cliente nella barra delle ricerche musicali ed, alla fine, è stato deciso il colore deepskyblu (#00bfff).
-Infine è stato definito il nome del progetto che si chiamerà **_SearchForYouMusic_**.
+Infine è stato definito il nome del progetto che si chiamerà **_SearchForYourMusic_**.
 
 
 ***
@@ -46,11 +46,11 @@ Il cliente è stato aggiornato sugli avanzamenti della pianificazione del proget
 
 Gentile Azienda TBT Spa,
 
-vi scrivo in merito al progetto da noi richiesto SeachForMyMusic. Vorrei aggiungere un piccolo dettaglio a riguardo: vorremmo che per poter utilizzare la nostra applicazione sia necessaria una connessione WiFi oppure i dati cellulare.
+vi scrivo in merito al progetto da noi richiesto SearchForYourMusic. Vorrei aggiungere un piccolo dettaglio a riguardo: vorremmo che per poter utilizzare la nostra applicazione sia necessaria una connessione WiFi oppure i dati cellulare.
 
 Cordiali Saluti,
 
-                                   Azienda discografica InfoManoTech
+                                   Azienda discografica InfoMaNoTech
 
 
 ***
@@ -59,7 +59,7 @@ Cordiali Saluti,
 
 _Inizio riunione con il cliente alle ore 10:15._
 
-Viene mostrata al cliente la pianificazione completa del progetto SearchForMyMusic. Dopo un'approfondita spiegazione il Project Manager dell'azienda discografica approva il lavoro svolto al momento e conferma il nostro Project Charter.
+Viene mostrata al cliente la pianificazione completa del progetto SearchForYourMusic. Dopo un'approfondita spiegazione il Project Manager dell'azienda discografica approva il lavoro svolto al momento e conferma il nostro Project Charter.
 
 
 ***
