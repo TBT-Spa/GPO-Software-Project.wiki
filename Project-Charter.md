@@ -76,9 +76,30 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 
 ##  _**E) AMBITO DI PROGETTO**_
 
+Il vincolo principale per l'azienda cliente è la qualità del prodotto finale. Per poter ottenere un lavoro di qualità saranno molto importanti i test che verranno eseguiti, il peer review del codice e la corretta documentazione del progetto.
 
+Inoltre dovrà essere dedicata particolare attenzione alla GUI che dovrà rendere le varie operazioni degli utenti del sistema semplice ed intuitivo.
 
+Inoltre, per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI e saranno comprese le dimostrazioni all'azienda cliente del sistema a compimento di ogni fase dello sviluppo del sistema.
 
+* Amministrazione (gestione delle canzoni)
+* Ricerca attraverso filtri
+* Tornare alla pagina iniziale
+
+Verranno fornite all'azienda cliente la documentazione per loro revisione durante le varie fasi di sviluppo
+
+Admin Manual
+User Manual
+Stewart Manual
+Installation Manual
+
+Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
+* Interfaccia User-Friendly
+* interfaccia grafica con background nero e con barra di ricerca delle canzoni centrale e di colore deepskyblu (#00bfff)
+* logo (nome progetto) in alto a destra di colore deepskyblu (#00bfff) e di font Times New Roman.
+* selezionando la canzone devono essere visualizzate maggiori informazioni (data di pubblicazione, link..)
+* "pulsante" per tornare alla pagina iniziale 
+* obbligatoria la connessione ad Internet per utilizzare l'app
 
 ##  _**F) ANALISI DEI RISCHI**_
 
