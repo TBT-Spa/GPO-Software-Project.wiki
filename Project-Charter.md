@@ -116,18 +116,6 @@ Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 ***
 
 
-##  _**F) ANALISI DEI RISCHI**_
-
-I seguenti punti sono i probabili rischi che potrei incontrare:
-
-* Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica
-* La qualità del prodotto finale potrebbe non soddisfare le aspettative del cliente
-* Superamento dei tempi previsti a causa di cambi di idee improvvisi del cliente
-* Superamento del budget causa spese impreviste
-* Imprevisti tecnici (perdita di dati, errori..) 
-
-
-***
 
 ### WBS
 
@@ -137,7 +125,7 @@ DA FAAAAAAAAAAAAREEEEEEEEEE EXCELL
 
 ***
 
- ## _**G) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
+ ## _**F) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
 Si identificano le seguenti MILE STONE:
 
@@ -162,7 +150,7 @@ Si identificano le seguenti MILE STONE:
 
 ***
 
-## _**H) ANALISI RISORSE**_
+## _**G) ANALISI RISORSE**_
 
 In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
@@ -184,22 +172,33 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 ***
 
-## _**I) MATRICE DELLE RESPONSABILITA' (RACI)**_
+## _**H) MATRICE DELLE RESPONSABILITA' (RACI)**_
 
 
 ***
 
-## _**J) PIANIFICAZIONE TEMPORALE**_
+## _**I) PIANIFICAZIONE TEMPORALE**_
 
 
 ***
 
-## _**K) ANALISI DEI RISCHI**_
+## _**J) ANALISI DEI RISCHI**_
+##  _**F) ANALISI DEI RISCHI**_
 
+I seguenti punti sono i probabili rischi che potrei incontrare:
+
+* Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica
+* La qualità del prodotto finale potrebbe non soddisfare le aspettative del cliente
+* Superamento dei tempi previsti a causa di cambi di idee improvvisi del cliente
+* Superamento del budget causa spese impreviste
+* Imprevisti tecnici (perdita di dati, errori..) 
+* Problemi di salute (malattia sviluppatori)
+* Calamita' naturali (corona virus)
+* Inesperienza team di sviluppo
 
 ***
 
-## _**L) ANALISI DEI COSTI**_
+## _**K) ANALISI DEI COSTI**_
 
 
 ### _**Costi diretti**_
