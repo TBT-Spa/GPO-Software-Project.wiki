@@ -182,8 +182,8 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 ***
 
-## _**J) ANALISI DEI RISCHI**_
-##  _**F) ANALISI DEI RISCHI**_
+
+##  _**j) ANALISI DEI RISCHI**_
 
 I seguenti punti sono i probabili rischi che potrei incontrare:
 
