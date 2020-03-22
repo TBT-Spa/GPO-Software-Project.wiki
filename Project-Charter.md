@@ -120,7 +120,8 @@ Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 ### WBS
 
 
-DA FAAAAAAAAAAAAREEEEEEEEEE EXCELL
+![WBS project](https://user-images.githubusercontent.com/56298575/77265528-3a2e4e80-6c9d-11ea-9657-b9185fa4b684.png)
+
 
 
 ***
