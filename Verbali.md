@@ -49,6 +49,7 @@ Gentile Azienda TBT Spa,
 vi scrivo in merito al progetto da noi richiesto SeachForMyMusic. Vorrei aggiungere un piccolo dettaglio a riguardo: vorremmo che per poter utilizzare la nostra applicazione sia necessaria una connessione WiFi oppure i dati cellulare.
 
 Cordiali Saluti,
+
                                    Azienda discografica InfoManoTech
 
 
