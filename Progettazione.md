@@ -10,7 +10,7 @@ NOTA: A differenza della WBS questa scoposizione e' prettamente di tipo tecnico.
 
 Sara' quindi ora di scegliere i singoli sviluppatori, e' generalmente compito del TEAM Manager che conosce i membri del proprio team ad assegnare i vari macroblocchi.
 
-Per fare cio' si puo' far uso della Matrice di Responsibilita'
+Per fare cio' si puo' far uso della [Matrice delle responsabilità](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Matrice-delle-responsabilit%C3%A0).
 
 Ogni membro del team di sviluppo sara' quindi impegnato a "studiare" il HLD e produrre un documento Low Level Design (LLD) del Macroblocco che deve sviluppare.
 
