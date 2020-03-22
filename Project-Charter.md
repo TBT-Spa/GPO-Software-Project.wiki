@@ -236,7 +236,7 @@ _Costo totale =_ 15 750,00 + 300 = 16 050,00 Euro
 
 Da riservare a eventi catastrofici che comporterebbero spese impreviste.
 
-Budget stimato: € 20 000
+_Budget stimato:_ € 20 000
 
 
 ***
