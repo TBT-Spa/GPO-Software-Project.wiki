@@ -200,14 +200,40 @@ I seguenti punti sono i probabili rischi che potrei incontrare:
 
 ## _**K) ANALISI DEI COSTI**_
 
-
 ### _**Costi diretti**_
+
+Supponiamo per semplicita' che
+
+* i 3 membri del team siano pagati 25 Eur/ora.
+* che ogni membro lavori 3 ore/gg per questo progetto
+* la durata del progetto sia di 70 gg
+
+_Costo Diretto =_ 25euro x 3ore x 70gg x 3membri = 15 750,00 Euro
 
 ### _**Costi indiretti**_
 
+Supponiamo
+
+**costo PC =** 1.200 Euro
+**durata PC =** 5 anni = 60 mesi
+**Durata progetto =** 3 mesi
+**Costo PC =** 3pc x 1.200Euri x 3mesi / 60mesi = 180 Euro
+
+Altri costi = 120 Euro
+
+_Costi Indiretti =_ 180 + 120 = 300 Euro
+
+### _**Costo totale progetto**_
+ 
+_Costo totale =_ 15 750,00 + 300 = 16 050,00 Euro
+
 ### _**Budget previsti**_
 
-### _**Previsioni**_
+Da riservare a eventi catastrofici che comporterebbero spese impreviste.
+
+Budget stimato: € 20 000
+
+
 
 
 ***
