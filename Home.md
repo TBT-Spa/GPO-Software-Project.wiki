@@ -22,7 +22,7 @@ In questo modo, innanzitutto, un giovane comincia a "cogliere" uno dei requisiti
 
 L'azienda che abbiamo deciso di creare è la **_[TBT Spa](https://github.com/TBT-Spa/GPO-Software-Project/wiki/TBT-Spa)_**, della quale ne fanno parte _Barberio Gaia_, _Tosetti Davide_ e _Tutino Marco_.
 
-Il progetto è nato da un'interessante proposta del professore di **GPO** (Gestione Progetto, Organizzazione D'Impresa), ma unisce in modo trasversale le competenze da noi acquisite in **Informatica** e **TPS** (Tecnologie e Progettazione di Sistemi Informatici e di Telecomunicazioni) con obbiettivo di simulazione di un'azienda informatica che dovrà sviluppare un sistema informatico partendo dalle richieste del cliente.
+Il progetto è nato da un'interessante proposta del professore di **GPO** (Gestione Progetto, Organizzazione D'Impresa), ma unisce in modo trasversale le competenze da noi acquisite in **Informatica** e **TPS** (Tecnologie e Progettazione di Sistemi Informatici e di Telecomunicazioni) con obbiettivo di simulare un'azienda informatica che dovrà sviluppare un sistema informatico partendo dalle richieste del cliente.
 
 Dopo aver preso in ascolto diverse richieste dai vari clienti, abbiamo deciso di prendere in considerazione la proposta dell'azienda discografica **InfoMaNoTech**, composta da _Ossola Noemi_, _Muià Marta_ e _Cavallone Marco_.
 
