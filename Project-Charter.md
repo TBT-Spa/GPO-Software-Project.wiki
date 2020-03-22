@@ -174,11 +174,13 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 ## _**H) MATRICE DELLE RESPONSABILITA' (RACI)**_
 
+ da fareeeeeeeeee
 
 ***
 
 ## _**I) PIANIFICAZIONE TEMPORALE**_
 
+da fareeeeeeeee
 
 ***
 
@@ -215,8 +217,11 @@ _Costo Diretto =_ 25euro x 3ore x 70gg x 3membri = 15 750,00 Euro
 Supponiamo
 
 **costo PC =** 1.200 Euro
+
 **durata PC =** 5 anni = 60 mesi
+
 **Durata progetto =** 3 mesi
+
 **Costo PC =** 3pc x 1.200Euri x 3mesi / 60mesi = 180 Euro
 
 Altri costi = 120 Euro
@@ -232,8 +237,6 @@ _Costo totale =_ 15 750,00 + 300 = 16 050,00 Euro
 Da riservare a eventi catastrofici che comporterebbero spese impreviste.
 
 Budget stimato: € 20 000
-
-
 
 
 ***
