@@ -29,14 +29,14 @@ Un modo per ricavare la **OBS** e' di partire dalla **WBS** e per ogni attivita'
 
 ### STEP 2 - seleziona le varie persone che appartengono all'organizzazione per i ruoli identificati
 
-foto
+![FOTO1GPO](https://user-images.githubusercontent.com/56298575/77241081-db5dcc00-6bed-11ea-807f-0f486c89d433.png)
 
 **NOTA:** nel caso l'organizzazione non avesse risorse umane sufficienti internamente, si potrebbe decidere di attingere a risorse esterne (o di assumere nuove risorse umane).
 
 ### STEP 3 - Genera la matrice RACI
 Incrociando la OBS con WBS si ottiene una matrice, le cui colonne sono le persone che lavoreranno al progetto (OBS), mentre le righe saranno le attivita' identificate nella WBS. Per ogni cella della matrice dovra' essere inserito un valore [R][A][C][I].
 
-FOTO
+![FOTO2GPO](https://user-images.githubusercontent.com/56298575/77241082-de58bc80-6bed-11ea-9df8-1a71277d4faa.png)
 
 Esempio:
-FOTO
+![FOTO3GPO](https://user-images.githubusercontent.com/56298575/77241113-2972cf80-6bee-11ea-973c-496814f88ae0.png)
