@@ -1,7 +1,7 @@
 ##   PROJECT CHARTER - SearchForYourMusic
 
 
-##  _**A)IDEA (AZIENDA COMMITTENTE)**_
+##  _**A) IDEA (AZIENDA COMMITTENTE)**_
 
 Lo scopo del progetto richiesto dall'azienda discografica InfoMaNoTech è facilitare la ricerca di una canzone e creare un'applicazione conveniente e facile da usare per gli utenti, fornendo la possibilità di ricercare attraverso il genere musicale, l'artista e il titolo della canzone.
 
@@ -65,29 +65,17 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
     d. "pulsante" per tornare indietro in modo da poter effettuare una nuova ricerca.
 
 
-
  ## _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
-Descrivere gli attori principali del progetto: cliente,fornitore,utilizzatori,project manager,altri ancora.
+1. **_Project Manager:_** Barberio Gaia
+2. **_Cliente:_** azienda discografica InfoMaNoTech
+3. **_Sviluppatori:_** tutti i componenti dell'azienda TBT Spa
+4. **_Autori documenti:_** tutti i componenti dell'azienda TBT Spa
+5. **_utenti:_** clienti che utilizzano l'applicazione
 
-***
-
-1. **_Committente:_** noi medesime
-2. **_Project Manager:_** noi medesime
-3. **_Architetto:_** studio Franceschetti
-4. **_Azienda edile:_** Impresa Edile Roma S.r.l.
-5. **_Finanzieri:_** Genitori, banca
-6. **_Permessi:_** comune e condominio
-7. **_Disturbati:_** condomini
 
 ##  _**E) AMBITO DI PROGETTO**_
 
-L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
-
-La parte più importante della definizione dell'ambito e' la [Work Breakdown Structure](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Work-Breakdown-Structure-(WBS)), in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
-
-
-***
 
 
 
