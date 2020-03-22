@@ -25,3 +25,5 @@ L'azienda che abbiamo deciso di creare è la **_TBT Spa_**, della quale ne fanno
 Il progetto è nato da un'interessante proposta del professore di **GPO** (Gestione Progetto, Organizzazione D'Impresa), ma unisce in modo trasversale le competenze da noi acquisite in **Informatica** e **TPS** (Tecnologie e Progettazione di Sistemi Informatici e di Telecomunicazioni) con obbiettivo di simulazione di un'azienda informatica che dovrà sviluppare un sistema informatico partendo dalle richieste del cliente.
 
 Dopo aver preso in ascolto diverse richieste dai vari clienti, abbiamo deciso di prendere in considerazione la proposta dell'azienda discografica **InfoMaNoTech**, composta da _Ossola Noemi_, _Muià Marta_ e _Cavallone Marco_.
+
+_Per maggiori dettagli sul progetto da noi intrapreso recarsi nella pagina "[Il Progetto](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Il-Progetto)"._
