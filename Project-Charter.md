@@ -164,7 +164,21 @@ Si identificano le seguenti MILE STONE:
 
 ## _**H) ANALISI RISORSE**_
 
+In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
+**Project Manager:** Barberio Gaia
+
+**Tech Manager:** Barberio Gaia
+
+**Lead Designer:** Barberio Gaia, Tosetti Davide, Tutino Marco
+
+**Documentation Developer:** Barberio Gaia, Tosetti Davide, Tutino Marco
+
+**Tester:** Tosetti Davide, Tutino Marco
+
+**Back-end Developer:** Barberio Gaia
+
+**Full-Stack Developer :** Tosetti Davide, Tutino Marco
 
 
 
