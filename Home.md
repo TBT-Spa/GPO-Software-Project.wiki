@@ -13,3 +13,12 @@ In pratica la valenza maggiore di questa iniziativa formativa risiede nel fatto 
  aziendale ed il mondo del lavoro in generale.
 
 In questo modo, innanzitutto, un giovane comincia a "cogliere" uno dei requisiti di base funzionale alla vita aziendale: essere in grado di agire con efficacia ed efficienza, dal punto di vista cognitivo, realizzativo e relazionale, entro contesti complessi in continua evoluzione. In secondo luogo può effettuare un inserimento lavorativo maggiormente consapevole, attivo e produttivo.
+
+
+***
+
+L'azienda che abbiamo deciso di creare è la **_TBT Spa_**, della quale ne fanno parte Barberio Gaia, Tosetti Davide e Tutino Marco.
+
+Il progetto è nato da un'interessante proposta del professore di GPO (Gestione Progetto, Organizzazione D'Impresa), ma unisce in modo trasversale le competenze da noi acquisite in Informatica e TPS (Tecnologie e Progettazione di Sistemi Informatici e di Telecomunicazioni) con obbiettivo di simulazione di un'azienda informatica che dovrà sviluppare un sistema informatico partendo dalle richieste del cliente.
+
+Dopo aver preso in ascolto diverse richieste dai vari clienti, abbiamo deciso di prendere in considerazione la proposta dell'azienda discografica **InfoMaNoTech**, composta da Ossola Noemi, Muià Marta e Cavallone Marco.
