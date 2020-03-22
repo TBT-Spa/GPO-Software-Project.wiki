@@ -55,4 +55,11 @@ Cordiali Saluti,
 
 ***
 
+## Verbale in seguito alla riunione del 11/03/2020
 
+_Inizio riunione con il cliente alle ore 10:15._
+
+Viene mostrata al cliente la pianificazione completa del progetto SearchForMyMusic. Dopo un'approfondita spiegazione il Project Manager dell'azienda discografica approva il lavoro svolto al momento e conferma il nostro Project Charter.
+
+
+***
