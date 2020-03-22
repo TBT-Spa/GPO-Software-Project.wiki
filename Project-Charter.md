@@ -135,7 +135,7 @@ Si identificano le seguenti MILE STONE:
 * Selezione team di sviluppo
 * HLD Document
 * Definizione Test di Sistema
-* Manuali utenti/amministratore/steward
+* Manuali utenti/amministratore
 * LLD Document
 * Definizione Test funzionali
 * Revisione LLD/Manuali
