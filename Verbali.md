@@ -2,9 +2,9 @@
 
 _Inizio riunione con il cliente alle ore 8:19._
 
-Il Project Manager dell'azienda discografica InfoMaNoTech,Ossola Noemi, ci ha presentato una richiesta molto dettagliata ed approfondita al nostro team: la sua azienda vorrebbe un'applicazione efficace ed utile per i suoi clienti in grado di ricercare il genere musicale, l'artista e il titolo di una canzone. Inoltre ci ha esplicitato che le caratteristiche di questa applicazione dovranno essere le seguenti:
+Il Project Manager dell'azienda discografica InfoMaNoTech, Ossola Noemi, ci ha presentato una richiesta molto dettagliata ed approfondita al nostro team: la sua azienda vorrebbe un'applicazione efficace ed utile per i suoi clienti in grado di ricercare il genere musicale, l'artista e il titolo di una canzone. Inoltre ci ha esplicitato che le caratteristiche di questa applicazione dovranno essere le seguenti:
 
-* essa dovrà essere semplice ma efficiente ed intuitivo, in modo da facilitarne l'utilizzo.
+* essa dovrà essere semplice ma efficiente ed intuitiva, in modo da facilitarne l'utilizzo.
 * l'interfaccia utente dovrà essere ben organizzata e piacevole all'occhio. 
 
 
