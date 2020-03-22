@@ -80,18 +80,14 @@ Il vincolo principale per l'azienda cliente è la qualità del prodotto finale. 
 
 Inoltre dovrà essere dedicata particolare attenzione alla GUI che dovrà rendere le varie operazioni degli utenti del sistema semplice ed intuitivo.
 
-Inoltre, per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI e saranno comprese le dimostrazioni all'azienda cliente del sistema a compimento di ogni fase dello sviluppo del sistema.
+Inoltre, per non incorrere a insoddisfazioni dell'azienda cliente, verrà richiesta una approvazione della GUI e saranno comprese le dimostrazioni all'azienda cliente del sistema a compimento di ogni fase dello sviluppo del sistema.
 
 * Amministrazione (gestione delle canzoni)
 * Ricerca attraverso filtri
 * Tornare alla pagina iniziale
 
-Verranno fornite all'azienda cliente la documentazione per loro revisione durante le varie fasi di sviluppo
+Verranno fornite all'azienda cliente la documentazione per loro revisione durante le varie fasi di sviluppo.
 
-Admin Manual
-User Manual
-Stewart Manual
-Installation Manual
 
 Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 * Interfaccia User-Friendly
