@@ -1,38 +1,25 @@
 ##   PROJECT CHARTER - SearchForYourMusic
 
 
-##  _**A) BREVE DESCRIZIONE DELL'IDEA**_
+##  _**A)IDEA (AZIENDA COMMITTENTE)**_
 
-Breve descrizione dell'idea che ha generato il progetto.
+Lo scopo del progetto richiesto dall'azienda discografica InfoMaNoTech è facilitare la ricerca di una canzone e creare un'applicazione conveniente e facile da usare per gli utenti, fornendo la possibilità di ricercare attraverso il genere musicale, l'artista e il titolo della canzone.
 
-***
+Il sistema si basa su un database relazionale con le sue funzioni di ricerca delle diverse canzoni. Avremo un server di database che supporta moltissime canzoni con i rispettivi attributi di genere musicale,artista e titolo. 
+Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuitiva e facile da usare.
 
+##  _**B) RISULTATI ATTESI (AZIENDA COMMITTENTE)**_
 
-##  _**B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE**_
-
-Descrizione dei motivi che spingono a intraprendere l'iniziativa. E' necessario, se possibile, quantificare i benefici, anche per i progetti più astratti. I valori permettono agli altri attori di dare il giusto supporto al committente, a volte se non si riesce a quantificare gli obbiettivi vuol dire che l'idea è ancora non è pronta.
-
-
-***
-
-
-
-##  _**C) OBIETTIVI DEL PROGETTO**_
-
-Descrizione del obiettivi evidenziando cosa occorre ottenere a fine progetto (scopo) per soddisfare i benefici attesi.
-Gli obiettivi attesi dovrebbero essere enunciati secondo il metodo S.M.A.R.T :
-- **_S = Specific (Specifico)_** Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
-
-- **_M = Measurable (Misurabile)_** Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
-
-- **_A = Achievable (Raggiungibile)_** Resta coi piedi per terra, il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
-
-- **_R = Realistic (Realistico)_** Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
-
-- **_T = Time-Based (Temporizzabile)_** Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
+* Efficienza ed intuitività nell'esecuzione delle ricerche, 
+* Facilità e velocità nella ricerca della canzone interessata all'utente;
+* Semplicità nella lettura delle informazioni riguardanti la canzone d'interesse;
+* Interfaccia amichevole(user-friendly) resa tale da essere accessibile da tutti;
+* I database contenenti i dati delle diverse canzoni dovrà essere consistente e sempre aggiornato;
 
 
-***
+##  _**C) OBIETTIVI/SPECIFICHE**_
+
+
 
 
 
