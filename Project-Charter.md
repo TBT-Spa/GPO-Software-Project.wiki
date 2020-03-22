@@ -103,7 +103,7 @@ Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 * "pulsante" per tornare alla pagina iniziale 
 * obbligatoria la connessione ad Internet per utilizzare l'app
 
-### WBS
+
 
 
 ##  _**F) ANALISI DEI RISCHI**_
@@ -117,7 +117,7 @@ I seguenti punti sono i probabili rischi che potrei incontrare:
 * Imprevisti tecnici (perdita di dati, errori..) 
 
 
-
+### WBS
 
 
 
