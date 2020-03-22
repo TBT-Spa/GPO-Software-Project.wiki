@@ -6,7 +6,7 @@ Una volta ottenuto il mandato, il LEAD DESIGNER del team avra' il compito di sud
 
 Il Lead Designer generera' un documento chiamato High Level Design (HLD) dove descrivera' l'architettura a livello dei macroblocchi, con una particolare attenzione alla funzione svolta da ogni blocco e le interazioni di ogni blocco con gli altri blocchi del progetto.
 
-NOTA: A differenza della WBS questa scoposizione e' prettamente di tipo tecnico.
+NOTA: A differenza della [WBS](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Work-Breakdown-Structure-(WBS)) questa scoposizione e' prettamente di tipo tecnico.
 
 Sara' quindi ora di scegliere i singoli sviluppatori, e' generalmente compito del TEAM Manager che conosce i membri del proprio team ad assegnare i vari macroblocchi.
 
