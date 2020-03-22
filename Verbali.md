@@ -36,6 +36,7 @@ Infine è stato definito il nome del progetto che si chiamerà **_SearchForYouMu
 ## Verbale in seguito alla riunione del 4/02/2020
 
 _Inizio riunione con il cliente alle ore 8:07._
+
 Il cliente è stato aggiornato sugli avanzamenti della pianificazione del progetto da lui richiesto e ne era molto soddisfatto. L'unica richiesta aggiuntiva è stata quella di includere nel front-end il nome del progetto, possibilmente in alto a destra: il colore dovrà essere lo stesso azzurro della barra delle ricerche musicali ed, inoltre, dovrà avere il font Times New Roman. 
 
 
