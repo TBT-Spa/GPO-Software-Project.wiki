@@ -19,7 +19,33 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 
 ##  _**C) OBIETTIVI/SPECIFICHE**_
 
+1. Ricerca canzone attraverso genere musicale
+    a. l'utente dovrà avere la possibilità di poter ricercare la canzone attraverso il filtro "genere musicale"
+    b. verrà fornita una lista di tutte le canzoni che avranno come genere musicale quello inserito
+    c. la lista dovrà essere presentata in ordine alfabetico
 
+2. Ricerca canzone attraverso artista
+    a. l'utente dovrà avere la possibilità di poter ricercare la canzone attraverso il filtro "artista"
+    b. verrà fornita una lista di tutte le canzoni che avranno come artista quello inserito
+    c. la lista dovrà essere presentata in ordine alfabetico
+
+3. Ricerca canzone attraverso titolo
+    a. l'utente dovrà avere la possibilità di poter ricercare la canzone attraverso il filtro "titolo"
+    b. verrà fornita una lista di tutte le canzoni che avranno come titolo quello inserito
+    c. la lista dovrà essere presentata in ordine alfabetico
+
+4. Dovrà fornire maggiori informazioni sulla canzone selezionata
+    a. dovrà fornire i restanti attributi 
+    b. dovrà fornire l'anno di pubblicazione su youtube
+    c. dovrà fornire il testo della canzone
+    d. dovrà fornire il link di youtube della canzone desiderata, in modo da poterla ascoltare
+
+5. SearchYourMusic
+    a. logo del progetto in alto a destra del colore e font predefiniti.
+    b. barra per la ricerca delle canzoni centrale del colore predefinito.
+    c. la barra dovrà dare la possibilità di effettuare una ricerca attraverso dei filtri: genere musicale, artista, 
+       titolo della canzone.
+    d. "pulsante" per tornare indietro in modo da poter effettuare una nuova ricerca.
 
 
 
