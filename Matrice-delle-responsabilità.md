@@ -15,7 +15,7 @@ Sono i 4 ruoli da identificare per ogni attivita'.
 **[I]nformed** (le persone da mantenere aggiornate sull'andamento del progetto ma che non hanno nessun potere decisionale). ES: Membri del team ma che non rientrano nelle altre 3 categorie
 
 ### STEP 1 - creare Organiztion Breakdown Structure (OBS)
-La struttura di scomposizione dell'organizzazione del progetto si chiama Organiztion Breakdown Structure.
+La struttura di scomposizione dell'organizzazione del progetto si chiama **Organiztion Breakdown Structure**.
 
 La OBS identifica i ruoli delle persone che lavoreranno al progetto.
 
@@ -25,18 +25,18 @@ ES
                        1x Project Mngr 
                        1x Scrittore Manuali
 
-Un modo per ricavare la OBS e' di partire dalla WBS e per ogni attivita' definire i ruoli necessari al suo compimento
+Un modo per ricavare la **OBS** e' di partire dalla **WBS** e per ogni attivita' definire i ruoli necessari al suo compimento
 
 ### STEP 2 - seleziona le varie persone che appartengono all'organizzazione per i ruoli identificati
-GPO-Functional-Diagram
 
-NOTA: nel caso l'organizzazione non avesse risorse umane sufficienti internamente, si potrebbe decidere di attingere a risorse esterne (o di assumere nuove risorse umane).
+foto
+
+**NOTA:** nel caso l'organizzazione non avesse risorse umane sufficienti internamente, si potrebbe decidere di attingere a risorse esterne (o di assumere nuove risorse umane).
 
 ### STEP 3 - Genera la matrice RACI
 Incrociando la OBS con WBS si ottiene una matrice, le cui colonne sono le persone che lavoreranno al progetto (OBS), mentre le righe saranno le attivita' identificate nella WBS. Per ogni cella della matrice dovra' essere inserito un valore [R][A][C][I].
 
-
+FOTO
 
 Esempio:
-
-ExampleRACI
+FOTO
