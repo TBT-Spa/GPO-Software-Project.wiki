@@ -8,6 +8,8 @@ Lo scopo del progetto richiesto dall'azienda discografica InfoMaNoTech è facili
 Il sistema si basa su un database relazionale con le sue funzioni di ricerca delle diverse canzoni. Avremo un server di database che supporta moltissime canzoni con i rispettivi attributi di genere musicale,artista e titolo. 
 Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuitiva e facile da usare.
 
+
+
 ##  _**B) RISULTATI ATTESI (AZIENDA COMMITTENTE)**_
 
 * Efficienza ed intuitività nell'esecuzione delle ricerche, 
@@ -15,6 +17,7 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 * Semplicità nella lettura delle informazioni riguardanti la canzone d'interesse;
 * Interfaccia amichevole(user-friendly) resa tale da essere accessibile da tutti;
 * I database contenenti i dati delle diverse canzoni dovrà essere consistente e sempre aggiornato;
+
 
 
 ##  _**C) OBIETTIVI/SPECIFICHE**_
@@ -65,13 +68,16 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
     d. "pulsante" per tornare indietro in modo da poter effettuare una nuova ricerca.
 
 
+
+
  ## _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
 1. **_Project Manager:_** Barberio Gaia
 2. **_Cliente:_** azienda discografica InfoMaNoTech
 3. **_Sviluppatori:_** tutti i componenti dell'azienda TBT Spa
 4. **_Autori documenti:_** tutti i componenti dell'azienda TBT Spa
-5. **_utenti:_** clienti che utilizzano l'applicazione
+5. **_Utenti:_** clienti che utilizzano l'applicazione
+
 
 
 ##  _**E) AMBITO DI PROGETTO**_
@@ -97,12 +103,19 @@ Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 * "pulsante" per tornare alla pagina iniziale 
 * obbligatoria la connessione ad Internet per utilizzare l'app
 
+### WBS
+
+
 ##  _**F) ANALISI DEI RISCHI**_
 
-Definizione dei rischi di progetto sulla base della raccolta delle informazioni realizzate sopratutto dagli operatori commerciali. Questo elemento iniziale è fondamentale perchè è il punto di partenza per l'analisi dei rischi sviluppata successivamente.
-
-***
 I seguenti punti sono i probabili rischi che potrei incontrare:
+
+* Mancanza di dettagli importanti causati da un'incomprensione o da una mancata richiesta specifica
+* La qualità del prodotto finale potrebbe non soddisfare le aspettative del cliente
+* Superamento dei tempi previsti a causa di cambi di idee improvvisi del cliente
+* Superamento del budget causa spese impreviste
+* Imprevisti tecnici (perdita di dati, errori..) 
+
 
 
 
