@@ -9,6 +9,8 @@ Il sistema si basa su un database relazionale con le sue funzioni di ricerca del
 Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuitiva e facile da usare.
 
 
+***
+
 
 ##  _**B) RISULTATI ATTESI (AZIENDA COMMITTENTE)**_
 
@@ -18,6 +20,8 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 * Interfaccia amichevole(user-friendly) resa tale da essere accessibile da tutti;
 * I database contenenti i dati delle diverse canzoni dovrà essere consistente e sempre aggiornato;
 
+
+***
 
 
 ##  _**C) OBIETTIVI/SPECIFICHE**_
@@ -69,6 +73,8 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 
 
 
+***
+
 
  ## _**D) ATTORI PRINCIPALI E LORO RUOLO (STAKEHOLDERs)**_
 
@@ -78,6 +84,8 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 4. **_Autori documenti:_** tutti i componenti dell'azienda TBT Spa
 5. **_Utenti:_** clienti che utilizzano l'applicazione
 
+
+***
 
 
 ##  _**E) AMBITO DI PROGETTO**_
@@ -105,6 +113,8 @@ Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 
 
 
+***
+
 
 ##  _**F) ANALISI DEI RISCHI**_
 
@@ -117,34 +127,59 @@ I seguenti punti sono i probabili rischi che potrei incontrare:
 * Imprevisti tecnici (perdita di dati, errori..) 
 
 
+***
+
 ### WBS
 
 
+DA FAAAAAAAAAAAAREEEEEEEEEE EXCELL
 
- ## _**G) PIANO LOGICO TEMPORALE**_
-
-Predisposizione di un gantt di progetto iniziale necessario sopratutto per definire i tempi globali di realizzazione.
 
 ***
 
+ ## _**G) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
 
- ## _**H) PIANO DEI COSTI**_
-
-Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una _**stima dei costi**_ delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una _**riserva**_ per gli imprevisti e per le attività a cui non ho pensato. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
-
-***
-
-
-
-### _**I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
-
-Vengono definite le modalità generali di verifica dello stato di avanzamento dei lavori del progetto e contestualmente delle modalità di comunicazione tra gli attori. Si definiscono la tipologia e la frequenza degli incontri di monitoraggio e le modalità di trasmissione delle informazioni (definizione dei report).
-
-***
-
-Si identificano le seguenti MILE STONE:
 
 
 
 ***
+
+## _**H) ANALISI RISORSE**_
+
+
+
+
+
+***
+
+## _**I) MATRICE DELLE RESPONSABILITA' (RACI)**_
+
+
+***
+
+## _**J) PIANIFICAZIONE TEMPORALE**_
+
+
+***
+
+## _**K) ANALISI DEI RISCHI**_
+
+
+***
+
+## _**L) ANALISI DEI COSTI**_
+
+
+### _**Costi diretti**_
+
+### _**Costi indiretti**_
+
+### _**Budget previsti**_
+
+### _**Previsioni**_
+
+
+***
+
+### _**MILESTONES**_
