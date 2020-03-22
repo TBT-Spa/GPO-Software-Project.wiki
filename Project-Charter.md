@@ -139,7 +139,24 @@ DA FAAAAAAAAAAAAREEEEEEEEEE EXCELL
 
  ## _**G) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI**_
 
+Si identificano le seguenti MILE STONE:
 
+* Definizione richiesta cliete
+* Project Charter
+* Contratto
+* Selezione team di sviluppo
+* HLD Document
+* Definizione Test di Sistema
+* Manuali utenti/amministratore/steward
+* LLD Document
+* Definizione Test funzionali
+* Revisione LLD/Manuali
+* Revisione codice/risultati test funzionali
+* Revisione test di Sistema
+* Stesura documentazione completa
+* Dimostrazione cliente
+* Installazione on site
+* Consegna con dimostrazione 
 
 
 
@@ -182,4 +199,3 @@ DA FAAAAAAAAAAAAREEEEEEEEEE EXCELL
 
 ***
 
-### _**MILESTONES**_
