@@ -25,7 +25,7 @@ ES
                        1x Project Mngr 
                        1x Scrittore Manuali
 
-Un modo per ricavare la **OBS** e' di partire dalla **WBS** e per ogni attivita' definire i ruoli necessari al suo compimento
+Un modo per ricavare la **OBS** e' di partire dalla **[WBS](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Work-Breakdown-Structure-(WBS))** e per ogni attivita' definire i ruoli necessari al suo compimento
 
 ### STEP 2 - seleziona le varie persone che appartengono all'organizzazione per i ruoli identificati
 
