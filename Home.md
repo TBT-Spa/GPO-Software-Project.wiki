@@ -26,4 +26,6 @@ Il progetto è nato da un'interessante proposta del professore di **GPO** (Gesti
 
 Dopo aver preso in ascolto diverse richieste dai vari clienti, abbiamo deciso di prendere in considerazione la proposta dell'azienda discografica **InfoMaNoTech**, composta da _Ossola Noemi_, _Muià Marta_ e _Cavallone Marco_.
 
-_Per maggiori dettagli sul progetto da noi intrapreso recarsi nella pagina "[Il Progetto](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Il-Progetto)"._
+* _Per maggiori dettagli sul progetto da noi intrapreso recarsi nella pagina "[Il Progetto](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Il-Progetto)"._
+
+* _Per maggiori dettagli sulla nostra azienda recarsi nella pagina "[TBT Spa](https://github.com/TBT-Spa/GPO-Software-Project/wiki/TBT-Spa)"._
