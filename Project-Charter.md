@@ -186,7 +186,7 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 ## _**I) PIANIFICAZIONE TEMPORALE**_
 
-da fareeeeeeeee  https://www.officetimeline.com/online/gantt-chart-maker
+![GANTT](https://user-images.githubusercontent.com/56298575/77374278-8f846180-6d6a-11ea-873f-c628194f1354.png)
 
 ***
 
