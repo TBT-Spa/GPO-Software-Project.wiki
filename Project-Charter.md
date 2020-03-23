@@ -130,7 +130,7 @@ _Tutti i vincoli sono emersi nelle riunioni fatte con l'azienda cliente, vedi [V
 
 Si identificano le seguenti MILE STONE:
 
-* Definizione richiesta cliete
+* Definizione richiesta cliente
 * Project Charter
 * Contratto
 * Selezione team di sviluppo
