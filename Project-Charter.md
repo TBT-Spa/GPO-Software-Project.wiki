@@ -180,7 +180,7 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 ## _**H) MATRICE DELLE RESPONSABILITA' (RACI)**_
 
- da fareeeeeeeeee
+![RACI](https://user-images.githubusercontent.com/56298575/77269211-7f0bb280-6ca8-11ea-9e51-629bf2b8b2af.png)
 
 ***
 
