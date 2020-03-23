@@ -111,7 +111,7 @@ Altri vincoli che l'azienda InfoMaNoTech ci ha imposto sono i seguenti:
 * "pulsante" per tornare alla pagina iniziale 
 * obbligatoria la connessione ad Internet per utilizzare l'app
 
-
+_Tutti i vincoli sono emersi nelle riunioni fatte con l'azienda cliente, vedi [Verbali](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Verbali)._
 
 ***
 
