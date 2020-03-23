@@ -172,6 +172,9 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 **Full-Stack Developer :** Tosetti Davide, Tutino Marco
 
 
+***
+
+![ruoli](https://user-images.githubusercontent.com/56298575/77268188-69e15480-6ca5-11ea-9ed1-ca09e4e4912b.png)
 
 ***
 
