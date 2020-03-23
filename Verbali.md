@@ -59,6 +59,15 @@ Cordiali Saluti,
 
 _Inizio riunione con il cliente alle ore 10:15._
 
+La nostra azienda, TBT Spa, si è riunita per effettuare un ultimo controllo completo del project charter del progetto SearchForYourMusic, in modo tale da poterlo far visionare al cliente. Il Team non ha riscontrato nessun errore e nessun problema. 
+
+
+***
+
+## Verbale in seguito alla riunione del 23/03/2020
+
+_Inizio riunione con il cliente alle ore 18:15._
+
 Viene mostrata al cliente la pianificazione completa del progetto SearchForYourMusic. Dopo un'approfondita spiegazione il Project Manager dell'azienda discografica approva il lavoro svolto al momento e conferma il nostro Project Charter.
 
 
