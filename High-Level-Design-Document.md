@@ -14,7 +14,7 @@ Questo è il blocco di codice che si occupa di gestire i dati.
 - Rappresenta anche lo stato dell'applicazione
 - È costituito da classi che hanno la connessione anche all'eventuale database
 - Il **Model** fornisce i dati al **Controller**, quando richiesti
-- Il **Model **aggiorna la struttura dati quando richiesto dal **Controller**
+- Il **Model** aggiorna la struttura dati quando richiesto dal **Controller**
 
 ### View Layer
 Responsabile dell'interfaccia utente dell'applicazione.
