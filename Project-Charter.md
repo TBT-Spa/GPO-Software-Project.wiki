@@ -242,3 +242,4 @@ _Budget stimato:_ € 20 000
 
 ***
 
+* [CliccareQui](https://github.com/TBT-Spa/GPO-Software-Project/wiki/Matrice-delle-responsabilit%C3%A0) per visualizzare la matrice delle responsabilità.
