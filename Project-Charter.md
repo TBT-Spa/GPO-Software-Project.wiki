@@ -178,20 +178,15 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 ***
 
-## _**H) MATRICE DELLE RESPONSABILITA' (RACI)**_
 
-![RACI](https://user-images.githubusercontent.com/56298575/77269211-7f0bb280-6ca8-11ea-9e51-629bf2b8b2af.png)
-
-***
-
-## _**I) PIANIFICAZIONE TEMPORALE**_
+## _**H) PIANIFICAZIONE TEMPORALE**_
 
 ![GANTT](https://user-images.githubusercontent.com/56298575/77374278-8f846180-6d6a-11ea-873f-c628194f1354.png)
 
 ***
 
 
-##  _**j) ANALISI DEI RISCHI**_
+##  _**I) ANALISI DEI RISCHI**_
 
 I seguenti punti sono i probabili rischi che potrei incontrare:
 
@@ -206,7 +201,7 @@ I seguenti punti sono i probabili rischi che potrei incontrare:
 
 ***
 
-## _**K) ANALISI DEI COSTI**_
+## _**J) ANALISI DEI COSTI**_
 
 ### _**Costi diretti**_
 
