@@ -165,7 +165,7 @@ In totale saranno disponibili 3 persone e ognuna di esse avrà più ruoli:
 
 **Tester:** Tosetti Davide, Tutino Marco
 
-**Back-end Developer:** Tosetti Davide 
+**Back-end Developer:** Tosetti Davide, Tutino Marco
 
 **Front-end Developer:** Barberio Gaia
 
