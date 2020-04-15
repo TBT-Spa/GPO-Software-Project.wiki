@@ -26,7 +26,7 @@ Il lato Client dovrà avere i seguenti requisiti:
 - selezionando la canzone devono essere visualizzate maggiori informazioni (data di pubblicazione, link..);
 - "pulsante" per tornare alla pagina iniziale.
 
-La leadership dello sviluppo del front-end sarà affidato a Barberio Gaia.
+La leadership dello sviluppo del front-end sarà affidato a **Barberio Gaia**.
 
 ### Server 
 Il lato Server comprenderà un DataBase integrato e sempre aggiornato con le diverse informazioni necessarie. 
@@ -37,4 +37,4 @@ Dovrà rispettare i seguenti requisiti:
 - DataBase consistente e sempre aggiornato;
 - Testato.
 
-La leadership dello sviluppo del back-end verrà affidato a Tosetti Davide e Tutino Marco.
+La leadership dello sviluppo del back-end verrà affidato a **Tosetti Davide** e **Tutino Marco**.
