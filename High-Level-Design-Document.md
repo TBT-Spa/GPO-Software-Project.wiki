@@ -12,7 +12,7 @@ Una volta definite le **funzioni** e le **interazioni** di ogni blocco, e comple
 Una volta che i vari blocchi sono stati decisi, ci potranno essere delle specifiche aggiuntive, questa volta non dettate dalle esigenze del cliente, ma bensì’ da esigenze tecniche e scelte a cui tutto il team si dovrà’ allineare, come per esempio il linguaggio di programmazione.
 
 ***
-## High Level Design Document - SearchYourMusic
+## High Level Design Document - SearchForYourMusic
 
 Per la realizzazione del nostro progetto sarà indispensabile costruire un'architettura di tipo client/server, in modo da evitare attacchi indesiderati. Inoltre per soddisfare le esigenze del cliente sarà presente una GUI user-friendly per semplificare la ricerca agli utenti. Infine servirà un protocollo di comunicazione TCP/IP per la nostra architettura.
 
