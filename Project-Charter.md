@@ -213,6 +213,8 @@ Supponiamo per semplicita' che
 
 _Costo Diretto =_ 25euro x 3ore x 70gg x 3membri = 15 750,00 Euro
 
+![c diretti](https://user-images.githubusercontent.com/56298575/79449955-70cd5f80-7fe4-11ea-9185-7e7b2f101136.png)
+
 ### _**Costi indiretti**_
 
 Supponiamo
@@ -229,6 +231,8 @@ Altri costi = 120 Euro
 
 _Costi Indiretti =_ 180 + 120 = 300 Euro
 
+![c,indiretti](https://user-images.githubusercontent.com/56298575/79449994-82af0280-7fe4-11ea-9fdb-94b5c70af5ff.png)
+
 ### _**Costo totale progetto**_
  
 _Costo totale =_ 15 750,00 + 300 = 16 050,00 Euro
@@ -239,6 +243,7 @@ Da riservare a eventi catastrofici che comporterebbero spese impreviste.
 
 _Budget stimato:_ € 20 000
 
+![c tot](https://user-images.githubusercontent.com/56298575/79450038-95293c00-7fe4-11ea-97c8-c92b90386d07.png)
 
 ***
 
