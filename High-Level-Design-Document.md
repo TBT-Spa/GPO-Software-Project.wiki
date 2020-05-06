@@ -35,7 +35,23 @@ Dovrà rispettare i seguenti requisiti:
 
 - Sviluppato attraverso il linguaggio di programmazione Java;
 - supportato da qualunque sistema operativo;
-- DataBase consistente e sempre aggiornato;
+- Gestione DataBase consistente e sempre aggiornato;
 - Testato.
 
 La leadership dello sviluppo del back-end verrà affidato a **Tosetti Davide** e **Tutino Marco**.
+
+### Database
+- Gestione delle tabelle (Modello logico):
+    Tabella TitoliCanzoni con attributi IdCanzone e Titolo;
+
+    Tabella AutoriCanzoni con attributi IdCanzone e Autore;
+
+    Tabella GeneriMusicali con attributi IdCanzone e GenereMusicale;
+
+    Tabella AltreInformazioni con attributi IdCanzone, LinkYoutube, Testo e AnnoPubblicazione.
+
+- Gestione delle query (interrogazioni);
+- Gestione delle relazioni tra tabelle (vincoli d'integrità referenziale);
+- Gestione dei dati;
+
+La leadership della gestione del database verrà affidata a **Barberio Gaia**.
