@@ -42,16 +42,16 @@ La leadership dello sviluppo del back-end verrà affidato a **Tosetti Davide** e
 
 ### Database
 - Gestione delle tabelle (Modello logico):
-    Tabella TitoliCanzoni con attributi IdCanzone e Titolo;
+    _Tabella TitoliCanzoni con attributi IdCanzone e Titolo;_
 
-    Tabella AutoriCanzoni con attributi IdCanzone e Autore;
+    _Tabella AutoriCanzoni con attributi IdCanzone e Autore;_
 
-    Tabella GeneriMusicali con attributi IdCanzone e GenereMusicale;
+    _Tabella GeneriMusicali con attributi IdCanzone e GenereMusicale;_
 
-    Tabella AltreInformazioni con attributi IdCanzone, LinkYoutube, Testo e AnnoPubblicazione.
+    _Tabella AltreInformazioni con attributi IdCanzone, LinkYoutube, Testo e AnnoPubblicazione._
 
 - Gestione delle query (interrogazioni);
 - Gestione delle relazioni tra tabelle (vincoli d'integrità referenziale);
-- Gestione dei dati;
+- Gestione dei dati.
 
 La leadership della gestione del database verrà affidata a **Barberio Gaia**.
