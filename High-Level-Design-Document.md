@@ -22,6 +22,8 @@ Per la realizzazione del nostro progetto sarà indispensabile costruire un'archi
 ![Blocchi](https://user-images.githubusercontent.com/56298575/81236847-69efa680-8ffe-11ea-96da-ac6f0edd4659.png)
 
 
+***
+
 ### Client 
 Il lato Client dovrà avere i seguenti requisiti:
 
@@ -33,6 +35,8 @@ Il lato Client dovrà avere i seguenti requisiti:
 
 La leadership dello sviluppo del front-end sarà affidato a **Barberio Gaia**.
 
+***
+
 ### Server 
 Il lato Server comprenderà un DataBase integrato e sempre aggiornato con le diverse informazioni necessarie. 
 Dovrà rispettare i seguenti requisiti:
@@ -43,6 +47,8 @@ Dovrà rispettare i seguenti requisiti:
 - Testato.
 
 La leadership dello sviluppo del back-end verrà affidato a **Tosetti Davide** e **Tutino Marco**.
+
+***
 
 ### Database
 - Gestione delle tabelle (Modello logico):
