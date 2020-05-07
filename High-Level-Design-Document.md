@@ -52,6 +52,7 @@ La leadership dello sviluppo del back-end verrà affidato a **Tosetti Davide** e
 
 ### Database
 - Gestione delle tabelle (Modello logico):
+
     _Tabella TitoliCanzoni con attributi IdCanzone e Titolo;_
 
     _Tabella AutoriCanzoni con attributi IdCanzone e Autore;_
