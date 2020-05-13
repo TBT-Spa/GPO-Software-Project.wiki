@@ -2,7 +2,7 @@ Un **database** è un insieme di informazioni (o dati) strutturate in genere mem
 I dati all'interno dei tipi più comuni di database attualmente in funzione vengono generalmente presentati in righe e colonne contenute in una serie di tabelle per garantire l'efficienza di elaborazione e query dei dati. Tali dati possono poi essere facilmente visualizzati, gestiti, modificati, aggiornati, controllati e organizzati. La maggior parte dei database utilizza il **linguaggio SQL** (Structured Query Language) per scrivere i dati ed eseguirne le query.
 
 ***
-Il **database** sarà in comunicazione con il server attraverso il protocollo di comunicazione TCP/IP (Transfer Control Protocol),protocollo orientato alla connessione, che trasferisce i dati in modo sicuro ed affidabile. 
+Il **database** sarà in comunicazione con il server attraverso il protocollo di comunicazione **TCP/IP (Transfer Control Protocol)**,protocollo orientato alla connessione che trasferisce i dati in modo sicuro ed affidabile. 
 
  
 La gestione delle tabelle (Modello logico) dovrà essere così strutturato:
