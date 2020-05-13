@@ -51,6 +51,9 @@ La leadership dello sviluppo del back-end verrà affidato a **Tosetti Davide** e
 ***
 
 ### Database
+
+- Interfaccia grafica User-Friendly per poter aggiornare e gestire le informazioni contenute nella base di dati;
+
 - Gestione delle tabelle (Modello logico):
 
     _Tabella TitoliCanzoni con attributi IdCanzone e Titolo;_
