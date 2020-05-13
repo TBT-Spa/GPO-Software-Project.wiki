@@ -4,7 +4,7 @@ La **Server side** è composta da due classi:
 
 ***
 ### ServerTCP
-La classe _ServerTCP_attende le richieste di connessioni dai Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
+La classe _ServerTCP_ attende le richieste di connessioni dai Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
 
 All'interno del main():
 * poniamo il server in ascolto alla porta desiderata per i clients che richiedono connessione;
