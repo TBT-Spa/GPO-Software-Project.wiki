@@ -19,6 +19,7 @@ Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuiti
 * Semplicità nella lettura delle informazioni riguardanti la canzone d'interesse;
 * Interfaccia amichevole(user-friendly) resa tale da essere accessibile da tutti;
 * I database contenenti i dati delle diverse canzoni dovrà essere consistente e sempre aggiornato;
+* I database dovranno avere un'interfaccia grafica User-Friendly in modo da facilitarne l'aggiornamento e la gestione all'amministratore dell'azienda cliente.
 
 
 ***
