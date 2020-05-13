@@ -1,4 +1,4 @@
-La **Client side** è composta da due classi:
+La **Client side** è composta da due classi e un'interfaccia grafica:
 * ClientRichiesta 
 * ClientAscolto
 * GUI
@@ -27,7 +27,7 @@ All'interno della classe:
 
 ***
 ### GUI
-La Graphical User Interface(GUI) dovrà avere i seguenti requisiti:
+La _Graphical User Interface(GUI)_ dovrà avere i seguenti requisiti:
 * Interfaccia User-Friendly;
 * interfaccia grafica con background nero e con barra di ricerca delle canzoni centrale e di colore deepskyblu (#00bfff);
 * logo (nome progetto) in alto a destra di colore deepskyblu (#00bfff) e di font Times New Roman;
