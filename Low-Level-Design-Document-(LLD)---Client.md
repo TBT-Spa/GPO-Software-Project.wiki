@@ -1,6 +1,7 @@
 La **Client side** è composta da due classi:
 * ClientRichiesta 
 * ClientAscolto
+* GUI
 
 ***
 ### ClientRichiesta 
@@ -25,3 +26,4 @@ All'interno della classe:
 * termine connessione socket.
 
 ***
+### GUI
