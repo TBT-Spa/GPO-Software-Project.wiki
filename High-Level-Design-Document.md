@@ -24,7 +24,7 @@ Per la realizzazione del nostro progetto sarà indispensabile costruire un'archi
 
 ***
 ### Comunicazione
-I **Client** avviano la comunicazione con il **Server** attraverso il protocollo **TCP/IP** eseguendo una **richiesta** allo stesso Server. In seguito il Server, dopo aver accettato e ascoltato la richiesta, effettua delle **query**(interrogazioni) alla base di dati al fine di soddisfare la richiesta ricevuta. Al termine dell'interrogazione il Server **restituisce**(risponde) al Client il risultato della query: nel caso di esito negativo restituisce un **messaggio di errore.**
+I **Clients** avviano la comunicazione con il **Server** attraverso il protocollo **TCP/IP** eseguendo una **richiesta** allo stesso Server. In seguito il Server, dopo aver accettato e ascoltato la richiesta, effettua delle **query**(interrogazioni) alla base di dati al fine di soddisfare la richiesta ricevuta. Al termine dell'interrogazione il Server **restituisce**(risponde) al Client il risultato della query: nel caso di esito negativo restituisce un **messaggio di errore.**
 
 ***
 
