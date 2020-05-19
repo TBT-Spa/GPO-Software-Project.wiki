@@ -19,7 +19,7 @@ Per la realizzazione del nostro progetto sarà indispensabile costruire un'archi
 ## Suddivisione in Blocchi:
 
 ### Schema a blocchi
-![Immaginenuova](https://user-images.githubusercontent.com/56298575/82306174-fca92180-99be-11ea-87a3-05b439f2e743.png)
+![Immagine](https://user-images.githubusercontent.com/56298575/82306902-f23b5780-99bf-11ea-8112-47a296e146af.png)
 
 
 ***
