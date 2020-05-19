@@ -14,7 +14,7 @@ Una volta che i vari blocchi sono stati decisi, ci potranno essere delle specifi
 ***
 # High Level Design Document - SearchForYourMusic
 
-Per la realizzazione del nostro progetto sarà indispensabile costruire un'architettura di tipo **client/server**, in modo da evitare attacchi indesiderati. Inoltre per soddisfare le esigenze del cliente sarà presente una **GUI user-friendly** per semplificare la ricerca agli utenti. Infine servirà un protocollo di comunicazione **TCP/IP** per la nostra architettura.
+Per la realizzazione del nostro progetto sarà indispensabile costruire un'architettura di tipo **client/server**, in modo da evitare attacchi indesiderati. Inoltre per soddisfare le esigenze del cliente sarà presente una **GUI user-friendly** per semplificare la ricerca agli utenti. Infine servirà un protocollo di comunicazione **TCP/IP** per la nostra architettura ed, inoltre, verrà utilizzata la **crittografia asimmetrica** tramite l'algoritmo **RSA**.
 
 ## Suddivisione in Blocchi:
 
